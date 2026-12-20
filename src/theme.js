@@ -1,0 +1,62 @@
+// Warna dan bentuk dasar seluruh aplikasi. Ubah di sini, bukan di tiap halaman.
+// Efek kaca (latar tembus pandang dan blur) diatur di styles.css, bagian "Tampilan kaca".
+export const colors = {
+  navy: '#1f3f73',
+  primary: '#2b5797',
+  bronze: '#9a7353',
+  text: '#16243b',
+  muted: '#52627a',
+}
+
+export const theme = {
+  token: {
+    colorPrimary: colors.primary,
+    colorLink: colors.primary,
+    colorInfo: colors.primary,
+    colorInfoBg: 'rgba(232, 240, 252, 0.8)',
+    colorInfoBorder: 'rgba(160, 186, 226, 0.7)',
+    colorTextBase: colors.text,
+    colorTextSecondary: colors.muted,
+    colorTextDescription: colors.muted,
+    colorBgLayout: 'transparent',
+    colorBgContainer: 'rgba(255, 255, 255, 0.7)',
+    colorBgElevated: 'rgba(255, 255, 255, 0.96)',
+    colorBorder: 'rgba(120, 140, 170, 0.35)',
+    colorBorderSecondary: 'rgba(255, 255, 255, 0.55)',
+    borderRadius: 14,
+    borderRadiusLG: 24,
+    controlHeight: 36,
+    fontSize: 14,
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'Plus Jakarta Sans Variable', Roboto, sans-serif",
+  },
+  components: {
+    Layout: { siderBg: 'transparent', headerBg: 'transparent', bodyBg: 'transparent' },
+    Menu: {
+      itemBg: 'transparent',
+      subMenuItemBg: 'transparent',
+      itemColor: 'rgba(255, 255, 255, 0.92)',
+      itemHoverColor: '#ffffff',
+      itemHoverBg: 'rgba(255, 255, 255, 0.14)',
+      itemSelectedBg: 'rgba(140, 120, 106, 0.92)',
+      itemSelectedColor: '#ffffff',
+      groupTitleColor: 'rgba(255, 255, 255, 0.72)',
+      itemHeight: 42,
+      itemBorderRadius: 14,
+      activeBarBorderWidth: 0,
+      collapsedIconSize: 18,
+    },
+    Card: { headerFontSize: 15 },
+    Table: {
+      headerBg: '#e1ebf7',
+      headerColor: '#0e2c54',
+      rowHoverBg: '#e0eaf6',
+      cellPaddingBlock: 7,
+      cellPaddingInline: 8,
+      cellFontSize: 14,
+      headerSplitColor: 'rgba(120, 140, 170, 0.25)',
+    },
+    Button: { primaryShadow: '0 6px 16px rgba(31, 63, 115, 0.35)', fontWeight: 600 },
+    Collapse: { headerBg: 'transparent' },
+    Tag: { borderRadiusSM: 999 },
+  },
+}
